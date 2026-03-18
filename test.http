@@ -1,0 +1,37 @@
+### Отримати всі машини
+GET http://localhost:3000/api/cars
+
+### Додати нову машину
+POST http://localhost:3000/api/cars
+Content-Type: application/json
+
+{
+    "number": "AA0001BB",
+    "year": 2023,
+    "make": "Audi",
+    "color": "Black",
+    "condition": "New",
+    "owner": "Sydorenko",
+    "address": "Odesa, Deribasivska St."
+}
+
+### Оновити дані про машину
+
+PUT http://localhost:3000/api/cars/1
+Content-Type: application/json
+
+{
+    "number": "AA1234BB",
+    "year": 2020,
+    "make": "Toyota",
+    "color": "Midnight Blue",
+    "condition": "Used (Excellent)",
+    "owner": "John",
+    "address": "Uzhhorod, Central St."
+}
+
+### Видалити машину з ID 1
+DELETE http://localhost:3000/api/cars/1
+
+### Отримати всі машини
+GET http://localhost:3000/api/cars/?make=Tesla
